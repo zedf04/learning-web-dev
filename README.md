@@ -65,7 +65,7 @@ MERN-Stack-Learning/
 
 My assignments and projects will be deployed as I progress through the course.
 
-**GitHub Repository:** [MERN-Stack-Learning](https://github.com/zedf04/MERN-Stack-Learning)
+**GitHub Repository:** [learning-web-dev][(https://github.com/zedf04/MERN-Stack-Learning)](https://github.com/zedf04/learning-web-dev)
 
 ## 📈 Progress
 
